@@ -4,9 +4,6 @@ A static DevOps and AWS portfolio by Allu Satyanarayana Murthy.
 
 **[Live portfolio](https://asmportfolio.site)** · **[View résumé](portfolio/assets/resume.pdf)**
 
-[![ASM Portfolio homepage showing the navigation, introduction, and portrait]
-<img width="1920" height="1141" alt="image" src="https://github.com/user-attachments/assets/9bfe3e8f-8923-49ed-897e-836d1c7e46e6" />
-
 
 ## AWS Deployment
 
@@ -96,5 +93,7 @@ I used **$150 in AWS Free Tier credits** to launch this portfolio. Estimates bel
 | EBS storage | Additional, based on volume type and size |
 | Domain registration | Billed separately by Hostinger. See the invoice for the INR total. |
 | TLS certificate | Free through Let’s Encrypt |
+
+<img width="1920" height="1141" alt="image" src="https://github.com/user-attachments/assets/9bfe3e8f-8923-49ed-897e-836d1c7e46e6" />
 
 At these rates, $150 could cover about 343 days of compute and IPv4 alone. EBS and other charges reduce this estimate. On the AWS Free plan, the actual limit is six months from account creation or until the credits run out, whichever comes first. Check AWS Console Home for plan days remaining and **Billing → Credits** for the balance and expiry.
