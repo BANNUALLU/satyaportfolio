@@ -4,7 +4,9 @@ A static DevOps and AWS portfolio by Allu Satyanarayana Murthy.
 
 **[Live portfolio](https://asmportfolio.site)** · **[View résumé](portfolio/assets/resume.pdf)**
 
-[![ASM Portfolio homepage showing the navigation, introduction, and portrait](docs/portfolio-preview.png)](https://asmportfolio.site)
+[![ASM Portfolio homepage showing the navigation, introduction, and portrait]
+<img width="1920" height="1141" alt="image" src="https://github.com/user-attachments/assets/9bfe3e8f-8923-49ed-897e-836d1c7e46e6" />
+
 
 ## AWS Deployment
 
